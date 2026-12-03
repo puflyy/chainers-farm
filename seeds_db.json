@@ -419,20 +419,6 @@
         "image_url": "https://api.minaryganar.com/assets/chainers/seeds/radish/shared/images/radish_shared_icon.webp",
         "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/radish/shared/images/radish_shared_icon.webp\" alt=\"Radi̇sh\">"
     },
-    "67dc227a59b878f195998e60": {
-        "name": "Gi̇nger",
-        "seed_id": "67dc227a59b878f195998e60",
-        "duration": 28140,
-        "hours": 7,
-        "minutes": 49,
-        "time_str": "7 sa 49 dk",
-        "tier": 1,
-        "bp_min": "0.42",
-        "stock": 1,
-        "code_key": "common_gi̇nger_seeds",
-        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/ginger/shared/images/ginger_shared_icon.webp",
-        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/ginger/shared/images/ginger_shared_icon.webp\" alt=\"Gi̇nger\">"
-    },
     "67dc227a59b878f195998ec0": {
         "name": "Spi̇nach",
         "seed_id": "67dc227a59b878f195998ec0",
@@ -881,20 +867,6 @@
         "image_url": "https://api.minaryganar.com/assets/chainers/seeds/pineapple/shared/images/pineapple_shared_icon.webp",
         "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/pineapple/shared/images/pineapple_shared_icon.webp\" alt=\"Pi̇neapple\">"
     },
-    "68824771915623f3dcc1fafd": {
-        "name": "Pi̇neapple",
-        "seed_id": "68824771915623f3dcc1fafd",
-        "duration": 25200,
-        "hours": 7,
-        "minutes": 0,
-        "time_str": "7 sa 0 dk",
-        "tier": 1,
-        "bp_min": "0.60",
-        "stock": 1,
-        "code_key": "common_pi̇neapple_seeds",
-        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/pineapple/shared/images/pineapple_shared_icon.webp",
-        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/pineapple/shared/images/pineapple_shared_icon.webp\" alt=\"Pi̇neapple\">"
-    },
     "6af318b49fa4c16b7695d94d": {
         "name": "Cfb tree",
         "seed_id": "6af318b49fa4c16b7695d94d",
@@ -922,5 +894,33 @@
         "code_key": "rare_strawberry_seeds",
         "image_url": "https://api.minaryganar.com/assets/chainers/seeds/strawberry/shared/images/strawberry_shared_icon.webp",
         "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/strawberry/shared/images/strawberry_shared_icon.webp\" alt=\"Strawberry\">"
+    },
+    "68824771915623f3dcc1fb03": {
+        "name": "Pi̇neapple",
+        "seed_id": "68824771915623f3dcc1fb03",
+        "duration": 23400,
+        "hours": 6,
+        "minutes": 30,
+        "time_str": "6 sa 30 dk",
+        "tier": 2,
+        "bp_min": "1.28",
+        "stock": 1,
+        "code_key": "uncommon_pi̇neapple_seeds",
+        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/pineapple/shared/images/pineapple_shared_icon.webp",
+        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/pineapple/shared/images/pineapple_shared_icon.webp\" alt=\"Pi̇neapple\">"
+    },
+    "67dc227a59b878f195998e66": {
+        "name": "Gi̇nger",
+        "seed_id": "67dc227a59b878f195998e66",
+        "duration": 28140,
+        "hours": 7,
+        "minutes": 49,
+        "time_str": "7 sa 49 dk",
+        "tier": 2,
+        "bp_min": "0.86",
+        "stock": 1,
+        "code_key": "uncommon_gi̇nger_seeds",
+        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/ginger/shared/images/ginger_shared_icon.webp",
+        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/ginger/shared/images/ginger_shared_icon.webp\" alt=\"Gi̇nger\">"
     }
 }
