@@ -2400,5 +2400,145 @@
                 "code": "legendary_wheat_seeds"
             }
         }
+    },
+    "Blackberry": {
+        "image": "https://api.minaryganar.com/assets/chainers/seeds/blackberry/shared/images/blackberry_shared_icon.webp",
+        "tiers": {
+            "1": {
+                "hours": 0,
+                "minutes": 48,
+                "bp_min": "31.00",
+                "code": "common_blackberry_seeds"
+            },
+            "2": {
+                "hours": 1,
+                "minutes": 41,
+                "bp_min": "31.04",
+                "code": "uncommon_blackberry_seeds"
+            },
+            "3": {
+                "hours": 3,
+                "minutes": 32,
+                "bp_min": "31.06",
+                "code": "rare_blackberry_seeds"
+            },
+            "4": {
+                "hours": 7,
+                "minutes": 25,
+                "bp_min": "31.08",
+                "code": "epic_blackberry_seeds"
+            },
+            "5": {
+                "hours": 15,
+                "minutes": 33,
+                "bp_min": "31.10",
+                "code": "legendary_blackberry_seeds"
+            }
+        }
+    },
+    "Dark rose": {
+        "image": "https://api.minaryganar.com/assets/chainers/seeds/dark_rose/shared/images/dark_rose_shared_icon.webp",
+        "tiers": {
+            "1": {
+                "hours": 0,
+                "minutes": 40,
+                "bp_min": "21.59",
+                "code": "common_dark_rose_seeds"
+            },
+            "2": {
+                "hours": 1,
+                "minutes": 27,
+                "bp_min": "23.80",
+                "code": "uncommon_dark_rose_seeds"
+            },
+            "3": {
+                "hours": 3,
+                "minutes": 20,
+                "bp_min": "26.10",
+                "code": "rare_dark_rose_seeds"
+            },
+            "4": {
+                "hours": 8,
+                "minutes": 0,
+                "bp_min": "28.50",
+                "code": "epic_dark_rose_seeds"
+            },
+            "5": {
+                "hours": 20,
+                "minutes": 0,
+                "bp_min": "31.00",
+                "code": "legendary_dark_rose_seeds"
+            }
+        }
+    },
+    "Frost lily": {
+        "image": "https://api.minaryganar.com/assets/chainers/seeds/frost_water_lily/shared/images/frost_water_lily_shared_icon.webp",
+        "tiers": {
+            "1": {
+                "hours": 0,
+                "minutes": 56,
+                "bp_min": "32.04",
+                "code": "common_frost_water_lily_seeds"
+            },
+            "2": {
+                "hours": 3,
+                "minutes": 43,
+                "bp_min": "34.10",
+                "code": "uncommon_frost_water_lily_seeds"
+            },
+            "3": {
+                "hours": 11,
+                "minutes": 9,
+                "bp_min": "37.15",
+                "code": "rare_frost_water_lily_seeds"
+            },
+            "4": {
+                "hours": 12,
+                "minutes": 12,
+                "bp_min": "41.20",
+                "code": "epic_frost_water_lily_seeds"
+            },
+            "5": {
+                "hours": 13,
+                "minutes": 15,
+                "bp_min": "46.25",
+                "code": "legendary_frost_water_lily_seeds"
+            }
+        }
+    },
+    "Sale tree": {
+        "image": "https://api.minaryganar.com/assets/chainers/seeds/sale_tree/shared/images/sale_tree_shared_icon.webp",
+        "tiers": {
+            "1": {
+                "hours": 4,
+                "minutes": 53,
+                "bp_min": "29.80",
+                "code": "common_sale_tree_seeds"
+            },
+            "2": {
+                "hours": 6,
+                "minutes": 6,
+                "bp_min": "30.05",
+                "code": "uncommon_sale_tree_seeds"
+            },
+            "3": {
+                "hours": 8,
+                "minutes": 15,
+                "bp_min": "30.30",
+                "code": "rare_sale_tree_seeds"
+            },
+            "4": {
+                "hours": 12,
+                "minutes": 22,
+                "bp_min": "30.55",
+                "code": "epic_sale_tree_seeds"
+            },
+            "5": {
+                "hours": 21,
+                "minutes": 0,
+                "bp_min": "31.05",
+                "code": "legendary_sale_tree_seeds"
+            }
+        }
     }
 }
