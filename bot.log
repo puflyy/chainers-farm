@@ -10066,3 +10066,6 @@
 [13:59:48] ⚠️ Git push uyarı verdi (değişiklik yok veya bağlantı hatası): fatal: unable to access 'https://github.com/puflyy/chainers-farm.git/': Could not resolve host: gith
 [13:59:55] 📦 GitHub Yedeklemesi Başlatılıyor [Geçen Süre: 6.4 saat]...
 [13:59:55] ⚠️ Bağlantı Hatası: HTTPSConnectionPool(host='chainers.io', port=443): Max retries exceeded with url: /api/farm/user/gardens (Caused by NameResolutionError("HTTPSConnection(host='chainers.io', port=443): Failed to resolve 'chainers.io' ([Errno 7] No address associated with hostname)"))
+[13:59:56] ⚠️ Git push uyarı verdi (değişiklik yok veya bağlantı hatası): fatal: unable to access 'https://github.com/puflyy/chainers-farm.git/': Could not resolve host: gith
+[14:00:03] 📦 GitHub Yedeklemesi Başlatılıyor [Geçen Süre: 6.4 saat]...
+[14:00:03] ⚠️ Bağlantı Hatası: HTTPSConnectionPool(host='chainers.io', port=443): Max retries exceeded with url: /api/farm/user/gardens (Caused by NameResolutionError("HTTPSConnection(host='chainers.io', port=443): Failed to resolve 'chainers.io' ([Errno 7] No address associated with hostname)"))
