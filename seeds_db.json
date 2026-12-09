@@ -251,20 +251,6 @@
         "image_url": "https://api.minaryganar.com/assets/chainers/seeds/fiery_barberry/shared/images/fiery_barberry_shared_icon.webp",
         "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/fiery_barberry/shared/images/fiery_barberry_shared_icon.webp\" alt=\"Fi̇ery barberry\">"
     },
-    "683dbe2ba9ec974575a4bf3c": {
-        "name": "Melon",
-        "seed_id": "683dbe2ba9ec974575a4bf3c",
-        "duration": 15600,
-        "hours": 4,
-        "minutes": 20,
-        "time_str": "4 sa 20 dk",
-        "tier": 4,
-        "bp_min": "4.62",
-        "stock": 1,
-        "code_key": "epic_melon_seeds",
-        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp",
-        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp\" alt=\"Melon\">"
-    },
     "6ab282d700c19f4431021fa9": {
         "name": "Li̇ght tree",
         "seed_id": "6ab282d700c19f4431021fa9",
@@ -699,34 +685,6 @@
         "image_url": "https://api.minaryganar.com/assets/chainers/seeds/leek/shared/images/leek_shared_icon.webp",
         "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/leek/shared/images/leek_shared_icon.webp\" alt=\"Leek\">"
     },
-    "683dbe2ba9ec974575a4bf36": {
-        "name": "Melon",
-        "seed_id": "683dbe2ba9ec974575a4bf36",
-        "duration": 16800,
-        "hours": 4,
-        "minutes": 40,
-        "time_str": "4 sa 40 dk",
-        "tier": 3,
-        "bp_min": "2.36",
-        "stock": 1,
-        "code_key": "rare_melon_seeds",
-        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp",
-        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp\" alt=\"Melon\">"
-    },
-    "683dbe2ba9ec974575a4bf2a": {
-        "name": "Melon",
-        "seed_id": "683dbe2ba9ec974575a4bf2a",
-        "duration": 18000,
-        "hours": 5,
-        "minutes": 0,
-        "time_str": "5 sa 0 dk",
-        "tier": 1,
-        "bp_min": "0.57",
-        "stock": 1,
-        "code_key": "common_melon_seeds",
-        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp",
-        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp\" alt=\"Melon\">"
-    },
     "673e0c942c7bfd708b35247d": {
         "name": "Watermelon",
         "seed_id": "673e0c942c7bfd708b35247d",
@@ -782,20 +740,6 @@
         "code_key": "common_radiant_calla_lily_seeds",
         "image_url": "https://api.minaryganar.com/assets/chainers/seeds/radiant_calla_lily/shared/images/radiant_calla_lily_shared_icon.webp",
         "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/radiant_calla_lily/shared/images/radiant_calla_lily_shared_icon.webp\" alt=\"Radiant calla lily\">"
-    },
-    "683dbe2ba9ec974575a4bf30": {
-        "name": "Melon",
-        "seed_id": "683dbe2ba9ec974575a4bf30",
-        "duration": 17400,
-        "hours": 4,
-        "minutes": 50,
-        "time_str": "4 sa 50 dk",
-        "tier": 2,
-        "bp_min": "1.10",
-        "stock": 1,
-        "code_key": "uncommon_melon_seeds",
-        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp",
-        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp\" alt=\"Melon\">"
     },
     "67dc227a59b878f195998e06": {
         "name": "Chi̇li̇ pepper",
@@ -936,5 +880,19 @@
         "code_key": "common_gi̇nger_seeds",
         "image_url": "https://api.minaryganar.com/assets/chainers/seeds/ginger/shared/images/ginger_shared_icon.webp",
         "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/ginger/shared/images/ginger_shared_icon.webp\" alt=\"Gi̇nger\">"
+    },
+    "683dbe2ba9ec974575a4bf42": {
+        "name": "Melon",
+        "seed_id": "683dbe2ba9ec974575a4bf42",
+        "duration": 14400,
+        "hours": 4,
+        "minutes": 0,
+        "time_str": "4 sa 0 dk",
+        "tier": 5,
+        "bp_min": "15.00",
+        "stock": 1,
+        "code_key": "legendary_melon_seeds",
+        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp",
+        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp\" alt=\"Melon\">"
     }
 }
