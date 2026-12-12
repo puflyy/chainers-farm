@@ -559,20 +559,6 @@
         "image_url": "https://api.minaryganar.com/assets/chainers/seeds/jack_pumpkin/shared/images/jack_pumpkin_shared_icon.webp",
         "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/jack_pumpkin/shared/images/jack_pumpkin_shared_icon.webp\" alt=\"Jack pumpki̇n\">"
     },
-    "6ab282d700c19f4431021f91": {
-        "name": "Li̇ght tree",
-        "seed_id": "6ab282d700c19f4431021f91",
-        "duration": 22080,
-        "hours": 6,
-        "minutes": 8,
-        "time_str": "6 sa 8 dk",
-        "tier": 1,
-        "bp_min": "1.80",
-        "stock": 3,
-        "code_key": "common_li̇ght_tree_seeds",
-        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/luminous_sap/shared/images/luminous_sap_shared_icon.webp",
-        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/luminous_sap/shared/images/luminous_sap_shared_icon.webp\" alt=\"Li̇ght tree\">"
-    },
     "67dc227a59b878f195998e42": {
         "name": "Garli̇c",
         "seed_id": "67dc227a59b878f195998e42",
@@ -894,5 +880,33 @@
         "code_key": "legendary_melon_seeds",
         "image_url": "https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp",
         "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/melon/shared/images/melon_shared_icon.webp\" alt=\"Melon\">"
+    },
+    "6b0da3a4b0ee3ac7da992886": {
+        "name": "Frost lily",
+        "seed_id": "6b0da3a4b0ee3ac7da992886",
+        "duration": 3360,
+        "hours": 0,
+        "minutes": 56,
+        "time_str": "56 dk",
+        "tier": 1,
+        "bp_min": "32.04",
+        "stock": 1,
+        "code_key": "common_frost_water_lily_seeds",
+        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/frost_water_lily/shared/images/frost_water_lily_shared_icon.webp",
+        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/frost_water_lily/shared/images/frost_water_lily_shared_icon.webp\" alt=\"Frost lily\">"
+    },
+    "6ab282d700c19f4431021f97": {
+        "name": "Li̇ght tree",
+        "seed_id": "6ab282d700c19f4431021f97",
+        "duration": 25740,
+        "hours": 7,
+        "minutes": 9,
+        "time_str": "7 sa 9 dk",
+        "tier": 2,
+        "bp_min": "5.60",
+        "stock": 1,
+        "code_key": "uncommon_li̇ght_tree_seeds",
+        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/luminous_sap/shared/images/luminous_sap_shared_icon.webp",
+        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/luminous_sap/shared/images/luminous_sap_shared_icon.webp\" alt=\"Li̇ght tree\">"
     }
 }
