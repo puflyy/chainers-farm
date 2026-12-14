@@ -722,7 +722,7 @@
         "time_str": "14 sa 20 dk",
         "tier": 1,
         "bp_min": "2.00",
-        "stock": 1,
+        "stock": 2,
         "code_key": "common_radiant_calla_lily_seeds",
         "image_url": "https://api.minaryganar.com/assets/chainers/seeds/radiant_calla_lily/shared/images/radiant_calla_lily_shared_icon.webp",
         "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/radiant_calla_lily/shared/images/radiant_calla_lily_shared_icon.webp\" alt=\"Radiant calla lily\">"
@@ -908,5 +908,19 @@
         "code_key": "uncommon_li̇ght_tree_seeds",
         "image_url": "https://api.minaryganar.com/assets/chainers/seeds/luminous_sap/shared/images/luminous_sap_shared_icon.webp",
         "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/luminous_sap/shared/images/luminous_sap_shared_icon.webp\" alt=\"Li̇ght tree\">"
+    },
+    "68824771915623f3dcc1fafd": {
+        "name": "Pi̇neapple",
+        "seed_id": "68824771915623f3dcc1fafd",
+        "duration": 25200,
+        "hours": 7,
+        "minutes": 0,
+        "time_str": "7 sa 0 dk",
+        "tier": 1,
+        "bp_min": "0.60",
+        "stock": 1,
+        "code_key": "common_pi̇neapple_seeds",
+        "image_url": "https://api.minaryganar.com/assets/chainers/seeds/pineapple/shared/images/pineapple_shared_icon.webp",
+        "icon": "<img src=\"https://api.minaryganar.com/assets/chainers/seeds/pineapple/shared/images/pineapple_shared_icon.webp\" alt=\"Pi̇neapple\">"
     }
 }
